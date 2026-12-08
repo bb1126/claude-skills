@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          { "type": "command", "command": "echo '{\"terminalSequence\":\"\\u0007\"}'" }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "permission_prompt|idle_prompt",
+        "hooks": [
+          { "type": "command", "command": "echo '{\"terminalSequence\":\"\\u0007\"}'" }
+        ]
+      }
+    ]
+  }
+}

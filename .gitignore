@@ -1,0 +1,7 @@
+# 手元だけのファイル（公開しない）
+*.local.md
+.denylist.local
+
+# Python
+__pycache__/
+.pytest_cache/
