@@ -2,6 +2,7 @@
 
 ## 未リリース
 
+- `scripts/context_inventory.sh`：Claude Code が読み込みうる指示・スキルの種類と量を、中身を出さずに一覧にするスクリプトを追加
 - `docs/improvement-loop.md`：リリース手順を「タグは GitHub の Releases 画面で作る」に変更
 
 ## 0.1.0
