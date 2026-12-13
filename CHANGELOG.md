@@ -2,6 +2,8 @@
 
 ## 未リリース
 
+- `docs/improvement-loop.md`：リリース手順を「タグは GitHub の Releases 画面で作る」に変更
+
 ## 0.1.0
 
 - `report-writer`、`error-analysis`、`pr-review` の3スキルを追加
