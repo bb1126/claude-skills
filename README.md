@@ -35,6 +35,10 @@ cd ~/claude-skills && git pull
 
 エージェントの応答が終わったときにベルを鳴らす設定例を [examples/settings.hooks.json](examples/settings.hooks.json) に置いています。`~/.claude/settings.json` に `hooks` の部分を追記して使います。
 
+## 読み込まれる指示の棚卸し（任意）
+
+`./scripts/context_inventory.sh` を、ふだん Claude Code を起動するフォルダで実行すると、読み込まれうる CLAUDE.md・ルール・スキル・自動メモリの場所と量を一覧にします。ファイルの中身は表示せず、このリポジトリ以外のスキル名やルール名は記号に置き換えます（`--names` で名前も表示）。
+
 ## 改善のしかた
 
 [docs/improvement-loop.md](docs/improvement-loop.md) を参照してください。変更の前に `python3 scripts/check_skills.py` と `pytest -q` を通します。
